@@ -5,53 +5,31 @@ GIS Developer | GIS Automation | Spatial ETL & Enterprise GIS
 </h3>
 
 <p align="left">
-Building systems that automate geospatial workflows, improve data quality, and transform business processes into scalable GIS solutions.
-</p>
+I enjoy building things that make people's work easier. For me, GIS is not just about maps and spatial data. It's about connecting people, data, and technology to solve real-world problems.
 
 <h3 align="left">👨‍💻 About Me</h3>
 
-I specialize in GIS automation, Spatial ETL, enterprise GIS, and geospatial data migration.
+I'm a GIS Developer who enjoys finding better ways to get things done. Much of my work involves looking at complex manual processes, understanding the challenges behind them, and figuring out how technology can make them simpler.
 
-Using Python, ArcPy, FME, ArcGIS Enterprise, QGIS, SQL, and VBA, I build solutions that reduce manual effort, improve data quality, and make GIS operations more reliable and repeatable.
+Using Python, ArcPy, FME, ArcGIS Enterprise, QGIS, SQL, and Excel VBA, I build automated workflows that make geospatial data easier to manage, process, and maintain.
 
-One of my recent projects involved enhancing a permit-processing automation platform that reduced turnaround time from approximately one week to one hour while supporting the processing of over 1,224 permit datasets. Along the way, I've developed migration frameworks, QA/QC systems, training programs, validation standards, and business-rule-driven workflows that support enterprise GIS operations.
+One of my proudest accomplishments was enhancing a permit-processing automation platform that brought turnaround time down from a week to an hour while increasing annual processing from approximately 500 to 1,224 permit datasets. Along the way, I've built data-migration workflows, QA/QC systems, validation standards, and automation tools that make everyday GIS operations more reliable.
 
 <h3 align="left">⚙️ Technical Expertise</h3>
 
-<b>🏢 Enterprise GIS & Data Management</b><br>
-Platforms: ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, 3GIS<br>
-Skills: Geodatabases, QA/QC, Data Governance, Production Deployments, Data Migration<br><br>
-
-<b>🔄 GIS Automation & Spatial ETL</b><br>
-Tools: Python (ArcPy), FME, ModelBuilder, Regex<br>
-Skills: Workflow Automation, Business Rule Implementation, Schema Transformation, Data Validation<br><br>
-
-<b>🌍 Open-Source GIS & Integration</b><br>
-Tools: QGIS, GeoPandas, Fiona, Pandas<br>
-Skills: Spatial Analysis, Data Migration, System Integration, Geospatial Processing, Validation<br><br>
-
-<b>💻 Development & Engineering Workflows</b><br>
-Tools: SQL, VBA, JavaScript, REST APIs, Excel Automation<br>
-Skills: Process Automation, Custom Applications, Reporting Workflows, Technical Integration<br><br>
-
-<b>📐 CAD & Engineering Data</b><br>
-Tools: CADWorx, AutoCAD, FME<br>
-Skills: CAD-to-GIS Conversion, Engineering Drawings, Infrastructure Data Management
-
-<h3 align="left">🚀 What I Build</h3>
-
-🗺️ Enterprise GIS Solutions<br>
-⚙️ GIS Automation & Spatial ETL Workflows<br>
-📊 Data Migration, QA/QC & Validation Frameworks<br>
-🔄 Business Rule Automation & Process Standardization<br>
-🚀 Internal Tools & GIS Utilities<br>
-🌐 Software & Geospatial Applications
+<b>Enterprise GIS:</b> ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, 3GIS<br>
+<b>Automation & Spatial ETL:</b> Python, ArcPy, FME, ModelBuilder, Arcade, Regex<br>
+<b>Open-Source GIS:</b> QGIS, GeoPandas, Fiona, Pandas<br>
+<b>Development & Integration:</b> SQL, Excel VBA, JavaScript, REST APIs, SharePoint<br>
+<b>CAD & Engineering:</b> AutoCAD, CADWorx, CAD-to-GIS Conversion
 
 <h3 align="left">🤝 Beyond the Code</h3>
 
-I enjoy documenting complex workflows, mentoring teammates, developing training materials, and turning undocumented processes into scalable systems. I believe great technical solutions should not only solve problems but also make future work easier for the people who depend on them.
+Some of the most rewarding parts of my work have nothing to do with writing code. I enjoy sharing knowledge, mentoring teammates, documenting complex workflows, and helping people become more confident with technology.
 
-I'm currently exploring cloud technologies, AI-assisted development, geospatial data engineering, and modern software engineering practices that can further scale GIS operations.
+I also enjoy building personal projects, experimenting with new technologies, and exploring what's possible beyond traditional GIS. Lately, I've been exploring cloud technologies, AI-assisted development, geospatial data engineering, and modern software engineering practices.
+
+There's always something new to learn, something interesting to build, and a better way to solve a problem.
 
 <h3 align="left">🌱 Outside of Work</h3>
 

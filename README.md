@@ -60,25 +60,19 @@ Building GIS tools taught me to ask where people lose time and how their systems
 ## <sub><sub><img width="28" src="studio/tools.svg" alt=""></sub></sub> Technical toolkit
 
 **Enterprise GIS**<br>
-<img alt="ArcGIS" src="studio/badges/arcgis.svg"> <img alt="ArcGIS Pro" src="studio/badges/arcgis-pro.svg"> <img alt="ArcGIS Enterprise" src="studio/badges/arcgis-enterprise.svg"> <img alt="ArcGIS Online" src="studio/badges/arcgis-online.svg"> <img alt="3GIS" src="studio/badges/3gis.svg">
+<img alt="ArcGIS" src="studio/badges/arcgis.svg"> <img alt="ArcGIS Pro" src="studio/badges/arcgis-pro.svg"> <img alt="ArcGIS Enterprise" src="studio/badges/arcgis-enterprise.svg"> <img alt="ArcGIS Online" src="studio/badges/arcgis-online.svg"> <img alt="3GIS" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/caddb9860d1798bf236fd1f8e6470b87d4d29f4f/studio/badges/3gis.svg">
 
 **Automation & Spatial ETL**<br>
 <img alt="Python" src="studio/badges/python.svg"> <img alt="ArcPy" src="studio/badges/arcpy.svg"> <img alt="ModelBuilder" src="studio/badges/modelbuilder.svg"> <img alt="Arcade" src="studio/badges/arcade.svg"> <img alt="Excel VBA" src="studio/badges/excel-vba.svg"> <img alt="Regex" src="studio/badges/regex.svg"> <img alt="FME" src="studio/badges/fme.svg">
 
-**Open-source GIS & data**<br>
-<img alt="QGIS" src="studio/badges/qgis.svg"> <img alt="GeoPandas" src="studio/badges/geopandas.svg"> <img alt="MongoDB" src="studio/badges/mongodb.svg"> <img alt="SQL" src="studio/badges/sql.svg"> <img alt="MySQL" src="studio/badges/mysql.svg"> <img alt="Pandas" src="studio/badges/pandas.svg">
+**Open-source GIS, data & integration**<br>
+<img alt="QGIS" src="studio/badges/qgis.svg"> <img alt="GeoPandas" src="studio/badges/geopandas.svg"> <img alt="SQL" src="studio/badges/sql.svg"> <img alt="MySQL" src="studio/badges/mysql.svg"> <img alt="Pandas" src="studio/badges/pandas.svg"> <img alt="SharePoint" src="studio/badges/sharepoint.svg"> <img alt="REST APIs" src="studio/badges/rest-apis.svg"> <img alt="GitHub" src="studio/badges/github.svg"> <img alt="Git" src="studio/badges/git.svg"> <img alt="npm" src="studio/badges/npm.svg">
 
 **Web & mobile**<br>
 <img alt="HTML5" src="studio/badges/html5.svg"> <img alt="JavaScript" src="studio/badges/javascript.svg"> <img alt="WordPress" src="studio/badges/wordpress.svg"> <img alt="CSS3" src="studio/badges/css3.svg"> <img alt="React Native" src="studio/badges/react-native.svg"> <img alt="React" src="studio/badges/react.svg"> <img alt="Android Studio" src="studio/badges/android-studio.svg"> <img alt="Node.js" src="studio/badges/node-js.svg">
 
-**Integration & delivery**<br>
-<img alt="SharePoint" src="studio/badges/sharepoint.svg"> <img alt="Trello" src="studio/badges/trello.svg"> <img alt="REST APIs" src="studio/badges/rest-apis.svg"> <img alt="GitHub" src="studio/badges/github.svg"> <img alt="npm" src="studio/badges/npm.svg"> <img alt="Git" src="studio/badges/git.svg"> <img alt="Cloudflare Pages" src="studio/badges/cloudflare-pages.svg"> <img alt="Firebase" src="studio/badges/firebase.svg">
-
-**CAD & 3D**<br>
-<img alt="AutoCAD" src="studio/badges/autocad.svg"> <img alt="CADWorx" src="studio/badges/cadworx.svg"> <img alt="CAD-to-GIS Conversion" src="studio/badges/cad-to-gis-conversion.svg"> <img alt="Three.js (3JS)" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/46688bbf17fea46b1981b0e1b56108b1affaf7d9/studio/badges/three-js-3js.svg"> <img alt="Blender" src="studio/badges/blender.svg">
-
-**Design & AI**<br>
-<img alt="Illustrator" src="studio/badges/illustrator.svg"> <img alt="Figma" src="studio/badges/figma.svg"> <img alt="Photoshop" src="studio/badges/photoshop.svg"> <img alt="ChatGPT" src="studio/badges/chatgpt.svg">
+**CAD, 3D, design & AI**<br>
+<img alt="AutoCAD" src="studio/badges/autocad.svg"> <img alt="CADWorx" src="studio/badges/cadworx.svg"> <img alt="CAD-to-GIS Conversion" src="studio/badges/cad-to-gis-conversion.svg"> <img alt="Three.js (3JS)" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/ed39503880fcd6ea3f9c0d9baee634f80d4c57d1/studio/badges/three-js-3js.svg"> <img alt="Blender" src="studio/badges/blender.svg"> <img alt="Illustrator" src="studio/badges/illustrator.svg"> <img alt="Figma" src="studio/badges/figma.svg"> <img alt="Photoshop" src="studio/badges/photoshop.svg"> <img alt="ChatGPT" src="studio/badges/chatgpt.svg">
 
 ---
 

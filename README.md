@@ -39,7 +39,7 @@ Plan routes and check boss weaknesses.<br>
 </tr>
 </table>
 
-### <sub><sub><sub><img width="28" src="studio/team.svg" alt=""></sub></sub></sub> Software collaborations
+### <img align="texttop" width="28" src="studio/team.svg" alt=""> Software collaborations
 
 **QuikDine** · Find recipes from ingredients you have on hand.<br>
 <a href="https://www.youtube.com/watch?v=kbyUfBJmxLE"><img src="studio/watch.svg" alt="Watch demo" align="middle"></a>  <a href="https://github.com/romellbermundo/QuikDine-Mobile"><img src="studio/source.svg" alt="Mobile source" align="middle"></a>
@@ -53,7 +53,7 @@ Plan routes and check boss weaknesses.<br>
 
 I improved the GIS permit-processing platform. My work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
-### <sub><sub><sub><img width="28" src="studio/ai.svg" alt=""></sub></sub></sub> Human × AI
+### <img align="texttop" width="28" src="studio/ai.svg" alt=""> Human × AI
 
 Building GIS tools taught me to ask where people lose time and how their systems fit together. I bring that experience and my own ideas to AI, and it helps me question assumptions and try approaches I might have missed. **The real test is whether what I build makes someone’s day easier.**
 
@@ -82,11 +82,11 @@ Building GIS tools taught me to ask where people lose time and how their systems
 
 ---
 
-### <sub><sub><sub><img width="28" src="studio/explore.svg" alt=""></sub></sub></sub> Currently exploring
+### <img align="texttop" width="28" src="studio/explore.svg" alt=""> Currently exploring
 
 Azure, cloud architecture, AI, data engineering and software engineering.
 
-### <sub><sub><sub><img width="28" src="studio/play.svg" alt=""></sub></sub></sub> Off the clock
+### <img align="texttop" width="28" src="studio/play.svg" alt=""> Off the clock
 
 Chess, basketball, pickleball, cycling and learning French.
 

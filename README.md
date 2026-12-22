@@ -31,7 +31,7 @@ Find ways to improve your public repos.<br>
 <a href="https://romellbermundo.github.io/react-calculator/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/react-calculator"><img src="studio/source.svg" alt="Source" align="middle"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/f6a8e29fa98894eefd25f7da42b4a85b81260b2c/studio/mmxguide.webp" alt="Mega Man X Field Guide featuring Chill Penguin, his Fire Wave weakness and six character portraits"></a><br>
+<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/5c034bdce80a7cf660a153917e7dce5b1a7ad8c9/studio/mmxguide.webp" alt="Mega Man X Field Guide featuring Chill Penguin, his Fire Wave weakness and six character portraits"></a><br>
 <strong>Mega Man X Field Guide</strong><br>
 Plan routes and check boss weaknesses.<br>
 <a href="https://romellbermundo.github.io/mmxguide/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/mmxguide"><img src="studio/source.svg" alt="Source" align="middle"></a>

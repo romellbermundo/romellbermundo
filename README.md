@@ -1,46 +1,51 @@
 ![Romell Bermundo — Build with purpose. Make life simpler.](studio/signature.svg)
 
+<a href="https://romellbermundo.com"><img width="186" src="studio/portfolio.svg" alt="Professional portfolio" align="center"></a> <a href="https://www.linkedin.com/in/romellbermundo/"><img width="110" src="studio/linkedin.svg" alt="LinkedIn" align="center"></a>
+
 I build web and mobile apps and automate enterprise GIS workflows. My specialty is moving spatial data between systems and catching errors before they reach the map.
 
-## Selected applications
+## <img src="studio/apps.svg" alt="" align="center"> Featured applications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="studio/linkedin-qrcode.webp" alt="Romell’s networking card"></a><br>
 <strong>LinkedIn QR Code</strong><br>
-Share your profile with a scan.<br>
-<a href="https://linkedin-qrcode.pages.dev/">Live demo</a>
+Share your profile with a scan. <br><br>
+<a href="https://linkedin-qrcode.pages.dev/"><img src="studio/demo.svg" alt="Live demo" align="center"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img width="100%" src="studio/github-portfolio-analyzer.webp" alt="Public GitHub username search"></a><br>
 <strong>GitHub Portfolio Analyzer</strong><br>
-Find ways to improve your public repos.<br>
-<a href="https://romellbermundo.github.io/github-portfolio-analyzer/">Live demo</a> · <a href="https://github.com/romellbermundo/github-portfolio-analyzer">Source</a>
+Find ways to improve your public repos. <br><br>
+<a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img src="studio/demo.svg" alt="Live demo" align="center"></a> <a href="https://github.com/romellbermundo/github-portfolio-analyzer"><img src="studio/source.svg" alt="Source" align="center"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://romellbermundo.github.io/react-calculator/"><img width="100%" src="studio/react-calculator.webp" alt="NEXUS 01 calculator keypad"></a><br>
 <strong>NEXUS 01</strong><br>
-<em>The future is calculated.</em> A React calculator.<br>
-<a href="https://romellbermundo.github.io/react-calculator/">Live demo</a> · <a href="https://github.com/romellbermundo/react-calculator">Source</a>
+<em>The future is calculated.</em> A React calculator. <br><br>
+<a href="https://romellbermundo.github.io/react-calculator/"><img src="studio/demo.svg" alt="Live demo" align="center"></a> <a href="https://github.com/romellbermundo/react-calculator"><img src="studio/source.svg" alt="Source" align="center"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="studio/mmxguide.webp" alt="Stage guide with boss weaknesses"></a><br>
 <strong>Mega Man X Field Guide</strong><br>
-Plan routes and check boss weaknesses.<br>
-<a href="https://romellbermundo.github.io/mmxguide/">Live demo</a> · <a href="https://github.com/romellbermundo/mmxguide">Source</a>
+Plan routes and check boss weaknesses. <br><br>
+<a href="https://romellbermundo.github.io/mmxguide/"><img src="studio/demo.svg" alt="Live demo" align="center"></a> <a href="https://github.com/romellbermundo/mmxguide"><img src="studio/source.svg" alt="Source" align="center"></a>
 </td>
 </tr>
 </table>
 
-### Full-stack collaborations
+### <img src="studio/team.svg" alt="" align="center"> Software collaborations
 
-- **QuikDine** · Find recipes from ingredients you have on hand. [Watch demo](https://www.youtube.com/watch?v=kbyUfBJmxLE) · [Mobile source](https://github.com/romellbermundo/QuikDine-Mobile)
-- **Potluckers** · Coordinate dishes and dietary needs for a shared meal. [Source](https://github.com/romellbermundo/Potluckers)
+**QuikDine** · Find recipes from ingredients you have on hand.<br>
+<a href="https://www.youtube.com/watch?v=kbyUfBJmxLE"><img src="studio/watch.svg" alt="Watch demo" align="center"></a> <a href="https://github.com/romellbermundo/QuikDine-Mobile"><img src="studio/source.svg" alt="Mobile source" align="center"></a>
 
-## Engineering impact
+**Potluckers** · Coordinate dishes and dietary needs for a shared meal.<br>
+<a href="https://github.com/romellbermundo/Potluckers"><img src="studio/source.svg" alt="Source" align="center"></a>
+
+## <img src="studio/trend.svg" alt="" align="center"> Engineering impact
 
 I improved a GIS permit-processing platform that handles more than a thousand datasets a year.
 
@@ -51,11 +56,11 @@ I improved a GIS permit-processing platform that handles more than a thousand da
 
 My GIS work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
-### Human × AI
+### <img src="studio/ai.svg" alt="" align="center"> Human × AI
 
 I start by asking where people lose time. I use AI to explore options and suggest edge cases, then I review the code and test it against the original problem.
 
-## Technical toolkit
+## <img src="studio/tools.svg" alt="" align="center"> Technical toolkit
 
 **Enterprise GIS**<br>
 <img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-155677?style=flat&amp;logo=arcgis&amp;logoColor=white"> <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-155677?style=flat"> <img alt="ArcGIS Enterprise" src="https://img.shields.io/badge/ArcGIS%20Enterprise-155677?style=flat"> <img alt="ArcGIS Online" src="https://img.shields.io/badge/ArcGIS%20Online-155677?style=flat"> <img alt="3GIS" src="https://img.shields.io/badge/3GIS-155677?style=flat">
@@ -84,4 +89,4 @@ I start by asking where people lose time. I use AI to explore options and sugges
 
 **Off the clock** · Chess, basketball, pickleball, cycling and learning French.
 
-[**Portfolio ↗**](https://romellbermundo.com)　 [**LinkedIn ↗**](https://www.linkedin.com/in/romellbermundo/)
+<a href="https://romellbermundo.com"><img width="186" src="studio/portfolio.svg" alt="Professional portfolio" align="center"></a> <a href="https://www.linkedin.com/in/romellbermundo/"><img width="110" src="studio/linkedin.svg" alt="LinkedIn" align="center"></a>

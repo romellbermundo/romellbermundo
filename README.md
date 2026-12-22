@@ -1,4 +1,4 @@
-![Romell Bermundo — Build with purpose. Make life simpler.](studio/signature.svg)
+![Romell Bermundo — Calgary, Alberta — Build with purpose. Make life simpler.](studio/calgary.svg)
 
 I’m a **software developer specializing in GIS automation**. I helped cut permit processing from **one week to one hour** and increase annual throughput from **about 500 to 1,224 datasets**.
 
@@ -55,7 +55,7 @@ I improved the GIS permit-processing platform. My work also covers data migratio
 
 ### <img width="16" src="studio/ai.svg" alt=""> Human × AI
 
-I start by asking where people lose time. I use AI to explore options and suggest edge cases, then I review the code and test it against the original problem.
+Building GIS tools taught me to ask where people lose time and how their systems fit together. I bring that experience and my own ideas to AI, and it helps me question assumptions and try approaches I might have missed. **The real test is whether what I build makes someone’s day easier.**
 
 ## <img width="19" src="studio/tools.svg" alt=""> Technical toolkit
 
@@ -90,6 +90,6 @@ Azure, cloud architecture, AI, data engineering and software engineering.
 
 Chess, basketball, pickleball, cycling and learning French.
 
-### <img width="16" src="studio/contact.svg" alt=""> Contact me
+## <sub><img width="28" src="studio/contact.svg" alt=""></sub> Contact me
 
-<a href="https://romellbermundo.com"><img src="studio/portfolio-rb.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>
+<a href="https://romellbermundo.com"><img src="studio/contact-portfolio.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/contact-linkedin.svg" alt="LinkedIn" align="middle"></a>

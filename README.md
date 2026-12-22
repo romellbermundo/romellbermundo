@@ -31,7 +31,7 @@ Find ways to improve your public repos.<br>
 <a href="https://romellbermundo.github.io/react-calculator/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/react-calculator"><img src="studio/source.svg" alt="Source" align="middle"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/16980b38ef6ff42d24cadf9a178a978cd1f9b9e4/studio/mmxguide.webp" alt="Mega Man X Field Guide with X and Zero, Magma Dragoon, Dynamo, Sigma, Vile, Dark Mantis and armor pickups"></a><br>
+<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/037c0559c908eba59fca2b9f0cc5f82e4d711d37/studio/mmxguide.webp" alt="Mega Man X Field Guide with X and Zero, Magma Dragoon, Iris, Sigma, Vile, Dynamo and armor pickups"></a><br>
 <strong>Mega Man X Field Guide</strong><br>
 Plan routes and check boss weaknesses.<br>
 <a href="https://romellbermundo.github.io/mmxguide/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/mmxguide"><img src="studio/source.svg" alt="Source" align="middle"></a>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334">
+<title>GIS permit processing before and after automation</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#092c3b"/><stop offset="1" stop-color="#091726"/></linearGradient><linearGradient id="bar"><stop stop-color="#19958e"/><stop offset="1" stop-color="#69f0ce"/></linearGradient></defs>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="470" height="332" rx="21" fill="url(#bg)" stroke="#275163" stroke-width="2"/>
+<g transform="translate(30 27)" fill="none" stroke="#ffca76" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="17" cy="17" r="16"/><path d="M17 7v11l8 4"/></g>
+<text x="81" y="54" font-size="33" font-weight="600" fill="#f2f6fc">Permit turnaround</text>
+<path d="M30 80H442" stroke="#315366" stroke-width="2"/>
+<text x="30" y="127" font-size="22" letter-spacing="2" fill="#b4c7d5" font-weight="600">BEFORE</text>
+<text x="440" y="130" font-size="39" text-anchor="end" fill="#d4deeb">1 week</text>
+<rect x="30" y="151" width="412" height="12" rx="6" fill="#8aa5b7"/>
+<text x="30" y="230" font-size="22" letter-spacing="2" font-weight="700" fill="#ffca76">AFTER</text>
+<text x="442" y="241" text-anchor="end" font-weight="700" font-size="69" fill="#ffca76">1 hour</text>
+<path d="M36 278H436" stroke="#355162" stroke-width="12" stroke-linecap="round"/><circle cx="36" cy="278" r="7" fill="#ffca76"/>
+</g><g transform="translate(488 0)">
+<rect x="1" y="1" width="470" height="332" rx="21" fill="url(#bg)" stroke="#275163" stroke-width="2"/>
+<g transform="translate(30 27)" fill="none" stroke="#65efd0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M2 29V18h6v11zM15 29V11h6v18zM28 29V3h6v26z"/></g>
+<text x="81" y="54" font-size="33" font-weight="600" fill="#f2f6fc">Datasets per year</text>
+<path d="M30 80H442" stroke="#315366" stroke-width="2"/>
+<text x="30" y="127" font-size="22" letter-spacing="2" fill="#b4c7d5" font-weight="600">BEFORE</text>
+<text x="440" y="130" font-size="39" text-anchor="end" fill="#d4deeb">≈500</text>
+<rect x="30" y="151" width="412" height="12" rx="6" fill="#203f50"/><rect x="30" y="151" width="168" height="12" rx="6" fill="#8aa5b7"/>
+<text x="30" y="230" font-size="22" letter-spacing="2" font-weight="700" fill="#65efd0">AFTER</text>
+<text x="442" y="241" text-anchor="end" font-weight="700" font-size="69" fill="#65efd0">1,224</text>
+<rect x="30" y="271" width="412" height="15" rx="7" fill="url(#bar)"/>
+</g></g></svg>

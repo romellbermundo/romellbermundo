@@ -13,7 +13,7 @@ I build web and mobile apps and automate spatial data migration and validation w
 <td width="50%" valign="top">
 <a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/linkedin-qrcode.webp" alt="Three finished LinkedIn QR cards with city, space and pirate themes"></a><br>
 <strong>LinkedIn QR Code</strong><br>
-Share your profile with a scan.<br>
+Turn your LinkedIn profile into a custom digital business card.<br>
 <a href="https://linkedin-qrcode.pages.dev/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>
 </td>
 <td width="50%" valign="top">

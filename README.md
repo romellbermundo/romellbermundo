@@ -1,4 +1,4 @@
-![Romell Bermundo — Calgary, Alberta — Build with purpose. Make life simpler.](https://raw.githubusercontent.com/romellbermundo/romellbermundo/a46a4b6c8244259768b0648408cf87962c4eb7d8/studio/calgary.svg)
+![Romell Bermundo — Build with purpose. Make life simpler.](https://raw.githubusercontent.com/romellbermundo/romellbermundo/81cc1adf21cdb050eb54bcccb0dd9606a676362e/studio/signature.svg)
 
 I’m a **software developer specializing in GIS automation**. I helped cut permit processing from **one week to one hour** and increase annual throughput from **about 500 to 1,224 datasets**.
 

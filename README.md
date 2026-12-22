@@ -1,102 +1,87 @@
-<h1 align="left">Hi! I'm Romell Bermundo 👋</h1>
+![Romell Bermundo — Build with purpose. Make life simpler.](studio/signature.svg)
 
-<h3 align="left">
-GIS Developer | GIS Automation | Spatial ETL & Enterprise GIS
-</h3>
+I build web and mobile apps and automate enterprise GIS workflows. My specialty is moving spatial data between systems and catching errors before they reach the map.
 
-<p align="left">
-I enjoy building things that make people's work easier. For me, GIS is not just about maps and spatial data. It's about connecting people, data, and technology to solve real-world problems.
+## Selected applications
 
-<h3 align="left">👨‍💻 About Me</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="studio/linkedin-qrcode.webp" alt="Romell’s networking card"></a><br>
+<strong>LinkedIn QR Code</strong><br>
+Share your profile with a scan.<br>
+<a href="https://linkedin-qrcode.pages.dev/">Live demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img width="100%" src="studio/github-portfolio-analyzer.webp" alt="Public GitHub username search"></a><br>
+<strong>GitHub Portfolio Analyzer</strong><br>
+Find ways to improve your public repos.<br>
+<a href="https://romellbermundo.github.io/github-portfolio-analyzer/">Live demo</a> · <a href="https://github.com/romellbermundo/github-portfolio-analyzer">Source</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://romellbermundo.github.io/react-calculator/"><img width="100%" src="studio/react-calculator.webp" alt="NEXUS 01 calculator keypad"></a><br>
+<strong>NEXUS 01</strong><br>
+<em>The future is calculated.</em> A React calculator.<br>
+<a href="https://romellbermundo.github.io/react-calculator/">Live demo</a> · <a href="https://github.com/romellbermundo/react-calculator">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="studio/mmxguide.webp" alt="Stage guide with boss weaknesses"></a><br>
+<strong>Mega Man X Field Guide</strong><br>
+Plan routes and check boss weaknesses.<br>
+<a href="https://romellbermundo.github.io/mmxguide/">Live demo</a> · <a href="https://github.com/romellbermundo/mmxguide">Source</a>
+</td>
+</tr>
+</table>
 
-I'm a GIS Developer who enjoys finding better ways to get things done. Much of my work involves looking at complex manual processes, understanding the challenges behind them, and figuring out how technology can make them simpler.
+### Full-stack collaborations
 
-Using Python, ArcPy, FME, ArcGIS Enterprise, QGIS, SQL, and Excel VBA, I build automated workflows that make geospatial data easier to manage, process, and maintain.
+- **QuikDine** · Find recipes from ingredients you have on hand. [Watch demo](https://www.youtube.com/watch?v=kbyUfBJmxLE) · [Mobile source](https://github.com/romellbermundo/QuikDine-Mobile)
+- **Potluckers** · Coordinate dishes and dietary needs for a shared meal. [Source](https://github.com/romellbermundo/Potluckers)
 
-One of my proudest accomplishments was enhancing a permit-processing automation platform that brought turnaround time down from a week to an hour while increasing annual processing from approximately 500 to 1,224 permit datasets. Along the way, I've built data-migration workflows, QA/QC systems, validation standards, and automation tools that make everyday GIS operations more reliable.
+## Engineering impact
 
-<h3 align="left">⚙️ Technical Expertise</h3>
+I improved a GIS permit-processing platform that handles more than a thousand datasets a year.
 
-<b>Enterprise GIS:</b> ArcGIS Pro, ArcGIS Enterprise, ArcGIS Online, 3GIS<br>
-<b>Automation & Spatial ETL:</b> Python, ArcPy, FME, ModelBuilder, Arcade, Regex<br>
-<b>Open-Source GIS:</b> QGIS, GeoPandas, Fiona, Pandas<br>
-<b>Development & Integration:</b> SQL, Excel VBA, JavaScript, REST APIs, SharePoint<br>
-<b>CAD & Engineering:</b> AutoCAD, CADWorx, CAD-to-GIS Conversion
+| Permit processing | Before | After |
+| :--- | ---: | ---: |
+| Turnaround | 1 week | **1 hour** |
+| Datasets per year | ≈500 | **1,224** |
 
-<h3 align="left">🤝 Beyond the Code</h3>
+My GIS work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
-Some of the most rewarding parts of my work have nothing to do with writing code. I enjoy sharing knowledge, mentoring teammates, documenting complex workflows, and helping people become more confident with technology.
+### Human × AI
 
-I also enjoy building personal projects, experimenting with new technologies, and exploring what's possible beyond traditional GIS. Lately, I've been exploring cloud technologies, AI-assisted development, geospatial data engineering, and modern software engineering practices.
+I start by asking where people lose time. I use AI to explore options and suggest edge cases, then I review the code and test it against the original problem.
 
-There's always something new to learn, something interesting to build, and a better way to solve a problem.
+## Technical toolkit
 
-<h3 align="left">🌱 Outside of Work</h3>
+**Enterprise GIS**<br>
+<img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-155677?style=flat&amp;logo=arcgis&amp;logoColor=white"> <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-155677?style=flat"> <img alt="ArcGIS Enterprise" src="https://img.shields.io/badge/ArcGIS%20Enterprise-155677?style=flat"> <img alt="ArcGIS Online" src="https://img.shields.io/badge/ArcGIS%20Online-155677?style=flat"> <img alt="3GIS" src="https://img.shields.io/badge/3GIS-155677?style=flat">
 
-♟️ Chess<br>
-🏀 Basketball & Pickleball<br>
-🚴 Cycling<br>
-🇫🇷 Learning French<br>
-💻 Exploring emerging technologies, AI, and automation
+**Automation & spatial ETL**<br>
+<img alt="Python" src="https://img.shields.io/badge/Python-126166?style=flat&amp;logo=python&amp;logoColor=white"> <img alt="ArcPy" src="https://img.shields.io/badge/ArcPy-126166?style=flat"> <img alt="FME" src="https://img.shields.io/badge/FME-126166?style=flat"> <img alt="ModelBuilder" src="https://img.shields.io/badge/ModelBuilder-126166?style=flat"> <img alt="Arcade" src="https://img.shields.io/badge/Arcade-126166?style=flat"> <img alt="Regex" src="https://img.shields.io/badge/Regex-126166?style=flat"> <img alt="Excel VBA" src="https://img.shields.io/badge/Excel%20VBA-126166?style=flat">
 
-<h3 align="left">🌐 Professional Portfolio</h3>
-<i>GIS Automation • Spatial ETL • Featured Projects</i><br>
-<a href="https://romellbermundo.com">romellbermundo.com</a><br><br>
+**Open-source GIS & data**<br>
+<img alt="QGIS" src="https://img.shields.io/badge/QGIS-266349?style=flat&amp;logo=qgis&amp;logoColor=white"> <img alt="GeoPandas" src="https://img.shields.io/badge/GeoPandas-266349?style=flat&amp;logo=geopandas&amp;logoColor=white"> <img alt="Fiona" src="https://img.shields.io/badge/Fiona-266349?style=flat"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-266349?style=flat&amp;logo=pandas&amp;logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-266349?style=flat"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-266349?style=flat&amp;logo=mysql&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-266349?style=flat&amp;logo=mongodb&amp;logoColor=white">
 
-<!-- Projects -->
-<h3 align="left">🚀Projects</h3>
-<a href="https://github.com/romellbermundo/QuikDine-Mobile">
-<img src="https://img.shields.io/badge/Github%20-quikdine%20%E2%86%92-gray.svg?colorA=655BE1&colorB=4F44D6&style=for-the-badge"/></a> 
-<a href="https://github.com/romellbermundo/Potluckers">
-<img src="https://img.shields.io/badge/Github%20-potlucker%20%E2%86%92-gray.svg?colorA=655BE1&colorB=4F44D6&style=for-the-badge"/></a> 
-<a href="https://www.youtube.com/watch?v=kbyUfBJmxLE">
-<img src="https://img.shields.io/badge/Youtube%20-quikdine%20%E2%86%92-gray.svg?colorA=61c265&colorB=4CAF50&style=for-the-badge"/></a>
-<!-- Languages and Tools -->
-<h3 align="left">🛠️Language and Tools</h3>
-<p>
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React Native-0088CC?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Yarn" src="https://img.shields.io/badge/-Yarn-2C8EBB?style=flat-square&logo=yarn&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="Trello" src="https://img.shields.io/badge/-Trello-0052CC?style=flat-square&logo=Trello&logoColor=white" />
-  <img alt="Expo" src="https://img.shields.io/badge/-Expo-5849BE?style=flat-square&logo=Expo&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/-GitHub-764ABC?style=flat-square&logo=git&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white" />
-  <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=Firebase&logoColor=red" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=Node.js&logoColor=black" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="Android Studio" src="https://img.shields.io/badge/-Android Studio-006400?style=flat-square&logo=AndroidStudio&logoColor=white" />
-</p>
-<!-- Extra Skills -->
-<h3 align="left">📊Extra Skills</h3>
-<p>
-  <img alt="3JS" src="https://img.shields.io/badge/-3JS-efda4d?style=flat-square&logo=threedotjs&logoColor=black" />
-  <img alt="Illustrator" src="https://img.shields.io/badge/-Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" />
-  <img alt="Cloudflare Pages" src="https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflarepages&logoColor=white" />
-  <img alt="Blender" src="https://img.shields.io/badge/-Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-  <img alt="AutoCAD" src="https://img.shields.io/badge/-AutoCAD-ca2323?style=flat-square&logo=autodesk&logoColor=white" />
-  <img alt="AFrame" src="https://img.shields.io/badge/-AFrame-eb2860?style=flat-square&logo=aframe&logoColor=white" />
-  <img alt="Hugo" src="https://img.shields.io/badge/-Hugo-FF4088?style=flat-square&logo=hugo&logoColor=white" />
-  <img alt="Wordpress" src="https://img.shields.io/badge/-Wordpress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
-  <img alt="ArcGIS" src="https://img.shields.io/badge/-ArcGIS-0573ba?style=flat-square&logo=arcgis&logoColor=white" />
-  <img alt="Midjourney" src="https://img.shields.io/badge/-Midjourney-3730a3?style=flat-square&logo=&logoColor=white" />
-  <img alt="Vercel" src="https://img.shields.io/badge/-Vercel-0070f3?style=flat-square&logo=vercel&logoColor=white" />
-  <img alt="Photoshop" src="https://img.shields.io/badge/-Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" />
-  <img alt="ChatGPT" src="https://img.shields.io/badge/-ChatGPT-74a89b?style=flat-square&logo=openai&logoColor=white" />
-  <img alt="Filmora" src="https://img.shields.io/badge/-Filmora-50e3c2?style=flat-square&logo=&logoColor=white" />
-</p>
+**Web & mobile**<br>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-324e86?style=flat&amp;logo=javascript&amp;logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-324e86?style=flat&amp;logo=react&amp;logoColor=white"> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-324e86?style=flat&amp;logo=react&amp;logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-324e86?style=flat&amp;logo=html5&amp;logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-324e86?style=flat&amp;logo=css&amp;logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-324e86?style=flat&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="Expo" src="https://img.shields.io/badge/Expo-324e86?style=flat&amp;logo=expo&amp;logoColor=white"> <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-324e86?style=flat&amp;logo=androidstudio&amp;logoColor=white"> <img alt="Hugo" src="https://img.shields.io/badge/Hugo-324e86?style=flat&amp;logo=hugo&amp;logoColor=white"> <img alt="WordPress" src="https://img.shields.io/badge/WordPress-324e86?style=flat&amp;logo=wordpress&amp;logoColor=white">
 
+**Integration & delivery**<br>
+<img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-424873?style=flat"> <img alt="SharePoint" src="https://img.shields.io/badge/SharePoint-424873?style=flat"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-424873?style=flat&amp;logo=firebase&amp;logoColor=white"> <img alt="Cloudflare Pages" src="https://img.shields.io/badge/Cloudflare%20Pages-424873?style=flat&amp;logo=cloudflarepages&amp;logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-424873?style=flat&amp;logo=vercel&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-424873?style=flat&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-424873?style=flat&amp;logo=github&amp;logoColor=white"> <img alt="npm" src="https://img.shields.io/badge/npm-424873?style=flat&amp;logo=npm&amp;logoColor=white"> <img alt="Yarn" src="https://img.shields.io/badge/Yarn-424873?style=flat&amp;logo=yarn&amp;logoColor=white"> <img alt="Trello" src="https://img.shields.io/badge/Trello-424873?style=flat&amp;logo=trello&amp;logoColor=white">
 
-<!-- GitHub Stats -->
+**CAD & 3D**<br>
+<img alt="AutoCAD" src="https://img.shields.io/badge/AutoCAD-694875?style=flat&amp;logo=autodesk&amp;logoColor=white"> <img alt="CADWorx" src="https://img.shields.io/badge/CADWorx-694875?style=flat"> <img alt="CAD-to-GIS Conversion" src="https://img.shields.io/badge/CAD--to--GIS%20Conversion-694875?style=flat"> <img alt="Three.js (3JS)" src="https://img.shields.io/badge/Three.js%20%283JS%29-694875?style=flat&amp;logo=threedotjs&amp;logoColor=white"> <img alt="AFrame" src="https://img.shields.io/badge/AFrame-694875?style=flat&amp;logo=aframe&amp;logoColor=white"> <img alt="Blender" src="https://img.shields.io/badge/Blender-694875?style=flat&amp;logo=blender&amp;logoColor=white">
 
-<!-- Contact Me -->
-<h3 align="left">📬Contact Me</h3>
-<p> <a href="https://www.linkedin.com/in/romellbermundo/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>  <a href="https://romellbermundo.com" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-565656?&style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
+**Design & AI**<br>
+<img alt="Figma" src="https://img.shields.io/badge/Figma-75405d?style=flat&amp;logo=figma&amp;logoColor=white"> <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-75405d?style=flat"> <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-75405d?style=flat"> <img alt="Filmora" src="https://img.shields.io/badge/Filmora-75405d?style=flat"> <img alt="Midjourney" src="https://img.shields.io/badge/Midjourney-75405d?style=flat"> <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-75405d?style=flat">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=romellbermundo&label=Profile%20views&color=0e75b6&style=flat" alt="romellbermundo" /> </p>
+---
+
+**Currently exploring** · Azure, cloud architecture, AI, data engineering and software engineering.
+
+**Off the clock** · Chess, basketball, pickleball, cycling and learning French.
+
+[**Portfolio ↗**](https://romellbermundo.com)　 [**LinkedIn ↗**](https://www.linkedin.com/in/romellbermundo/)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200">
+<title>Romell Bermundo — Build with purpose. Make life simpler.</title>
+<defs><linearGradient id="bg"><stop stop-color="#101722"/><stop offset="1" stop-color="#102e41"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#7dd3fc" opacity=".08" fill="none"/></pattern></defs>
+<rect width="960" height="200" rx="14" fill="url(#bg)"/><rect width="960" height="200" fill="url(#grid)"/>
+<g fill="none" stroke="#52ddec" transform="translate(798 92) rotate(-28)">
+<path opacity=".63" stroke-width="1" transform="scale(1.00)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.8264462809917356" transform="scale(1.21)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.7042253521126761" transform="scale(1.42)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.6134969325153374" transform="scale(1.63)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.5434782608695653" transform="scale(1.84)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".63" stroke-width="0.48780487804878053" transform="scale(2.05)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.4424778761061947" transform="scale(2.26)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.40485829959514175" transform="scale(2.47)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.373134328358209" transform="scale(2.68)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.34602076124567477" transform="scale(2.89)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".63" stroke-width="0.3225806451612903" transform="scale(3.10)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.3021148036253776" transform="scale(3.31)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.2840909090909091" transform="scale(3.52)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.2680965147453083" transform="scale(3.73)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.25380710659898476" transform="scale(3.94)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".63" stroke-width="0.24096385542168672" transform="scale(4.15)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.22935779816513766" transform="scale(4.36)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.2188183807439825" transform="scale(4.57)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.2092050209205021" transform="scale(4.78)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.2004008016032064" transform="scale(4.99)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".63" stroke-width="0.1923076923076923" transform="scale(5.20)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.18484288354898337" transform="scale(5.41)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.17793594306049823" transform="scale(5.62)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<path opacity=".26" stroke-width="0.17152658662092624" transform="scale(5.83)" d="M-37 0C-31-15-11-12 2-21S42-22 39-5S19 6 10 18S-48 23-37 0Z"/>
+<circle r="11" stroke="white"/><circle r="4" fill="#59efff"/><circle r="11"><animate attributeName="r" values="11;29" dur="2s" repeatCount="2"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="2"/></circle></g>
+<g font-family="Segoe UI,Arial,sans-serif" x="38"><text x="38" y="46" fill="#69e6ed" font-family="monospace" font-size="18" letter-spacing="2">&gt;_ SOFTWARE / GIS / AUTOMATION</text><text x="35" y="113" font-size="60" font-weight="700" fill="#f8fafc">Romell Bermundo</text><text x="38" y="162" font-size="29" fill="#d1dfea">Build with purpose. Make life simpler.</text></g></svg>

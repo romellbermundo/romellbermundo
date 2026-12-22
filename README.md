@@ -88,7 +88,7 @@ Azure, cloud architecture, AI, data engineering and software engineering.
 
 ### <img align="texttop" width="28" src="studio/play.svg" alt=""> Off the clock
 
-♟️ Chess · 🏀 Basketball · 🏓 Pickleball · 🚴 Cycling · 🇫🇷 Learning French
+♟️ Chess · 🏀 Basketball · 🏓 Pickleball · 🚴 Cycling · <img src="studio/fr.svg" width="16" alt="🇫🇷"> Learning French
 
 ## <sub><sub><img width="28" src="studio/contact.svg" alt=""></sub></sub> Contact me
 

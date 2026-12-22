@@ -6,7 +6,7 @@ I build web and mobile apps and automate spatial data migration and validation w
 
 <a href="https://romellbermundo.com"><img src="studio/portfolio.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>
 
-## <img width="24" src="studio/apps.svg" alt="" align="middle"> Featured applications
+## <img width="19" src="studio/apps.svg" alt=""> Featured applications
 
 <table>
 <tr>
@@ -39,7 +39,7 @@ Plan routes and check boss weaknesses.<br>
 </tr>
 </table>
 
-### <img width="21" src="studio/team.svg" alt="" align="middle"> Software collaborations
+### <img width="16" src="studio/team.svg" alt=""> Software collaborations
 
 **QuikDine** · Find recipes from ingredients you have on hand.<br>
 <a href="https://www.youtube.com/watch?v=kbyUfBJmxLE"><img src="studio/watch.svg" alt="Watch demo" align="middle"></a>  <a href="https://github.com/romellbermundo/QuikDine-Mobile"><img src="studio/source.svg" alt="Mobile source" align="middle"></a>
@@ -47,7 +47,7 @@ Plan routes and check boss weaknesses.<br>
 **Potluckers** · Coordinate dishes and dietary needs for a shared meal.<br>
 <a href="https://github.com/romellbermundo/Potluckers"><img src="studio/source.svg" alt="Source" align="middle"></a>
 
-## <img width="24" src="studio/trend.svg" alt="" align="middle"> Engineering impact
+## <img width="19" src="studio/trend.svg" alt=""> Engineering impact
 
 | Permit processing | Before | After |
 | :--- | ---: | ---: |
@@ -56,11 +56,11 @@ Plan routes and check boss weaknesses.<br>
 
 My GIS work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
-### <img width="21" src="studio/ai.svg" alt="" align="middle"> Human × AI
+### <img width="16" src="studio/ai.svg" alt=""> Human × AI
 
 I start by asking where people lose time. I use AI to explore options and suggest edge cases, then I review the code and test it against the original problem.
 
-## <img width="24" src="studio/tools.svg" alt="" align="middle"> Technical toolkit
+## <img width="19" src="studio/tools.svg" alt=""> Technical toolkit
 
 **Enterprise GIS**<br>
 <img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-155677?style=flat&amp;logo=arcgis&amp;logoColor=white"> <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-155677?style=flat"> <img alt="ArcGIS Enterprise" src="https://img.shields.io/badge/ArcGIS%20Enterprise-155677?style=flat"> <img alt="ArcGIS Online" src="https://img.shields.io/badge/ArcGIS%20Online-155677?style=flat"> <img alt="3GIS" src="https://img.shields.io/badge/3GIS-155677?style=flat">
@@ -85,11 +85,11 @@ I start by asking where people lose time. I use AI to explore options and sugges
 
 ---
 
-### <img width="21" src="studio/explore.svg" alt="" align="middle"> Currently exploring
+### <img width="16" src="studio/explore.svg" alt=""> Currently exploring
 
 Azure, cloud architecture, AI, data engineering and software engineering.
 
-### <img width="21" src="studio/play.svg" alt="" align="middle"> Off the clock
+### <img width="16" src="studio/play.svg" alt=""> Off the clock
 
 Chess, basketball, pickleball, cycling and learning French.
 

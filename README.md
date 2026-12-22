@@ -90,4 +90,6 @@ Azure, cloud architecture, AI, data engineering and software engineering.
 
 Chess, basketball, pickleball, cycling and learning French.
 
-<a href="https://romellbermundo.com"><img src="studio/portfolio.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>
+### <img width="16" src="studio/contact.svg" alt=""> Contact me
+
+<a href="https://romellbermundo.com"><img src="studio/portfolio-rb.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>

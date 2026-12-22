@@ -49,12 +49,9 @@ Plan routes and check boss weaknesses.<br>
 
 ## <img width="19" src="studio/trend.svg" alt=""> Engineering impact
 
-| Permit processing | Before | After |
-| :--- | ---: | ---: |
-| Turnaround | 1 week | **1 hour** |
-| Datasets per year | ≈500 | **1,224** |
+![GIS permit processing before and after automation. Turnaround fell from one week to one hour. Annual volume rose from about 500 to 1,224 datasets.](studio/permit-impact.svg)
 
-My GIS work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
+I improved the GIS permit-processing platform. My work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
 ### <img width="16" src="studio/ai.svg" alt=""> Human × AI
 

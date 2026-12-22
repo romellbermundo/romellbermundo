@@ -11,13 +11,13 @@ I build web and mobile apps and automate spatial data migration and validation w
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="studio/linkedin-qrcode.webp?v=2" alt="Three finished LinkedIn QR cards with city, space and pirate themes"></a><br>
+<a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/linkedin-qrcode.webp" alt="Three finished LinkedIn QR cards with city, space and pirate themes"></a><br>
 <strong>LinkedIn QR Code</strong><br>
 Share your profile with a scan.<br>
 <a href="https://linkedin-qrcode.pages.dev/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img width="100%" src="studio/github-portfolio-analyzer.webp?v=2" alt="Does your GitHub stand out? Portfolio Analyzer report"></a><br>
+<a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/github-portfolio-analyzer.webp" alt="Does your GitHub stand out? Portfolio Analyzer report"></a><br>
 <strong>GitHub Portfolio Analyzer</strong><br>
 Find ways to improve your public repos.<br>
 <a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/github-portfolio-analyzer"><img src="studio/source.svg" alt="Source" align="middle"></a>
@@ -25,13 +25,13 @@ Find ways to improve your public repos.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://romellbermundo.github.io/react-calculator/"><img width="100%" src="studio/react-calculator.webp?v=2" alt="NEXUS 01 displaying 4,096 against sky-blue digits"></a><br>
+<a href="https://romellbermundo.github.io/react-calculator/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/react-calculator.webp" alt="NEXUS 01 displaying 4,096 against sky-blue digits"></a><br>
 <strong>NEXUS 01</strong><br>
 <em>The future is calculated.</em> A React calculator.<br>
 <a href="https://romellbermundo.github.io/react-calculator/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/react-calculator"><img src="studio/source.svg" alt="Source" align="middle"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="studio/mmxguide.webp?v=2" alt="Mega Man X Field Guide with eight bosses and Chill Penguin’s stage tips"></a><br>
+<a href="https://romellbermundo.github.io/mmxguide/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/mmxguide.webp" alt="Mega Man X Field Guide with eight bosses and Chill Penguin’s stage tips"></a><br>
 <strong>Mega Man X Field Guide</strong><br>
 Plan routes and check boss weaknesses.<br>
 <a href="https://romellbermundo.github.io/mmxguide/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://github.com/romellbermundo/mmxguide"><img src="studio/source.svg" alt="Source" align="middle"></a>

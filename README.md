@@ -14,7 +14,7 @@ I build web and mobile apps and automate spatial data migration and validation w
 <a href="https://linkedin-qrcode.pages.dev/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/linkedin-qrcode.webp" alt="Three finished LinkedIn QR cards with city, space and pirate themes"></a><br>
 <strong>LinkedIn QR Code</strong><br>
 Turn your LinkedIn profile into a custom digital business card.<br>
-<a href="https://linkedin-qrcode.pages.dev/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://romellbermundo.com/#linkedin-qr-project"><img src="studio/samples.svg" alt="Samples" align="middle"></a>
+<a href="https://linkedin-qrcode.pages.dev/"><img src="studio/demo.svg" alt="Live demo" align="middle"></a>  <a href="https://romellbermundo.com/#qr-samples"><img src="studio/samples.svg" alt="Samples" align="middle"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://romellbermundo.github.io/github-portfolio-analyzer/"><img width="100%" src="https://raw.githubusercontent.com/romellbermundo/romellbermundo/86b55aa1f7a6aec176019b7645c9e271a20c01e9/studio/github-portfolio-analyzer.webp" alt="Does your GitHub stand out? Portfolio Analyzer report"></a><br>

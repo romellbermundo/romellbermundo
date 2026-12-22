@@ -6,7 +6,7 @@ I build web and mobile apps and automate spatial data migration and validation w
 
 <a href="https://romellbermundo.com"><img src="studio/portfolio.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>
 
-## <img align="texttop" width="28" src="studio/apps.svg" alt=""> Featured applications
+## <sub><sub><img width="28" src="studio/apps.svg" alt=""></sub></sub> Featured applications
 
 <table>
 <tr>
@@ -39,7 +39,7 @@ Plan routes and check boss weaknesses.<br>
 </tr>
 </table>
 
-### <sub><sub><img width="28" src="studio/team.svg" alt=""></sub></sub> Software collaborations
+### <sub><sub><sub><img width="28" src="studio/team.svg" alt=""></sub></sub></sub> Software collaborations
 
 **QuikDine** · Find recipes from ingredients you have on hand.<br>
 <a href="https://www.youtube.com/watch?v=kbyUfBJmxLE"><img src="studio/watch.svg" alt="Watch demo" align="middle"></a>  <a href="https://github.com/romellbermundo/QuikDine-Mobile"><img src="studio/source.svg" alt="Mobile source" align="middle"></a>
@@ -47,17 +47,17 @@ Plan routes and check boss weaknesses.<br>
 **Potluckers** · Coordinate dishes and dietary needs for a shared meal.<br>
 <a href="https://github.com/romellbermundo/Potluckers"><img src="studio/source.svg" alt="Source" align="middle"></a>
 
-## <img align="texttop" width="28" src="studio/trend.svg" alt=""> Engineering impact
+## <sub><sub><img width="28" src="studio/trend.svg" alt=""></sub></sub> Engineering impact
 
 <img width="508" src="studio/permit-impact.svg" alt="GIS permit processing before and after automation. Turnaround fell from one week to one hour. Annual volume rose from about 500 to 1,224 datasets.">
 
 I improved the GIS permit-processing platform. My work also covers data migration, QA/QC, validation standards and mentoring teammates who maintain these workflows.
 
-### <sub><sub><img width="28" src="studio/ai.svg" alt=""></sub></sub> Human × AI
+### <sub><sub><sub><img width="28" src="studio/ai.svg" alt=""></sub></sub></sub> Human × AI
 
 Building GIS tools taught me to ask where people lose time and how their systems fit together. I bring that experience and my own ideas to AI, and it helps me question assumptions and try approaches I might have missed. **The real test is whether what I build makes someone’s day easier.**
 
-## <img align="texttop" width="28" src="studio/tools.svg" alt=""> Technical toolkit
+## <sub><sub><img width="28" src="studio/tools.svg" alt=""></sub></sub> Technical toolkit
 
 **Enterprise GIS**<br>
 <img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-155677?style=flat&amp;logo=arcgis&amp;logoColor=white"> <img alt="ArcGIS Pro" src="https://img.shields.io/badge/ArcGIS%20Pro-155677?style=flat"> <img alt="ArcGIS Enterprise" src="https://img.shields.io/badge/ArcGIS%20Enterprise-155677?style=flat"> <img alt="ArcGIS Online" src="https://img.shields.io/badge/ArcGIS%20Online-155677?style=flat"> <img alt="3GIS" src="https://img.shields.io/badge/3GIS-155677?style=flat">
@@ -82,14 +82,14 @@ Building GIS tools taught me to ask where people lose time and how their systems
 
 ---
 
-### <sub><sub><img width="28" src="studio/explore.svg" alt=""></sub></sub> Currently exploring
+### <sub><sub><sub><img width="28" src="studio/explore.svg" alt=""></sub></sub></sub> Currently exploring
 
 Azure, cloud architecture, AI, data engineering and software engineering.
 
-### <sub><sub><img width="28" src="studio/play.svg" alt=""></sub></sub> Off the clock
+### <sub><sub><sub><img width="28" src="studio/play.svg" alt=""></sub></sub></sub> Off the clock
 
 Chess, basketball, pickleball, cycling and learning French.
 
-## <img align="texttop" width="28" src="studio/contact.svg" alt=""> Contact me
+## <sub><sub><img width="28" src="studio/contact.svg" alt=""></sub></sub> Contact me
 
 <a href="https://romellbermundo.com"><img src="studio/portfolio.svg" alt="Professional portfolio" align="middle"></a>  <a href="https://www.linkedin.com/in/romellbermundo/"><img src="studio/linkedin.svg" alt="LinkedIn" align="middle"></a>
